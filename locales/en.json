@@ -16,7 +16,8 @@
     "themeAuto": "System",
     "themeLight": "Light",
     "themeDark": "Dark",
-    "menu": "Open menu"
+    "menu": "Open menu",
+    "download": "Download"
   },
   "hero": {
     "eyebrow": "COMMUNICATION WITHOUT A CENTRAL POINT",
@@ -24,8 +25,9 @@
     "lead": "OpenMesh is a messenger built around privacy: chats are protected with end-to-end encryption by default, and you do not need a phone number to sign in.",
     "primary": "Open messenger",
     "secondary": "See how it works",
-    "note": "One web client for phones and computers · Installable PWA",
-    "visualAlt": "Diagram of devices exchanging encrypted messages through independent nodes"
+    "note": "Android · Windows · iPhone and iPad · any browser",
+    "visualAlt": "Diagram of devices exchanging encrypted messages through independent nodes",
+    "download": "Download the app"
   },
   "about": {
     "eyebrow": "WHAT IS OPENMESH",
@@ -356,5 +358,21 @@
     "sources": "Sources: Cloudflare TURN documentation (media encryption with DTLS; Cloudflare cannot access media contents; visible data includes IP addresses, ports and session times).",
     "botTitle": "OpenMesh support bot",
     "botBody": "Your chat with the OpenMesh bot is encrypted like any other chat. To answer in free text, the bot sends the text of your messages to it to the Groq AI service (without your name, ID or keys) and receives a reply. The conversation history is kept only in the bot's memory and is erased when it restarts. Questions you pass to the team with /human are read by the project administrator. Never send the bot your 12 recovery words or passwords — nobody will ever ask for them."
+  },
+  "download": {
+    "eyebrow": "DOWNLOAD",
+    "title": "OpenMesh on your devices",
+    "intro": "One account everywhere: sign in with your 12-word recovery phrase.",
+    "androidTitle": "Android",
+    "androidBody": "Real calls like in Telegram: full screen with a ringtone even on a locked phone. Message notifications and background work.",
+    "androidButton": "Download APK",
+    "androidNote": "Preview version. When installing, allow installs from this source.",
+    "windowsTitle": "Windows",
+    "windowsBody": "Its own window and a tray icon, starts with Windows, Windows notifications, incoming calls over all windows.",
+    "windowsButton": "Download for Windows",
+    "windowsNote": "Unsigned preview: if Windows warns you, click “More info” → “Run anyway”.",
+    "iosTitle": "iPhone and iPad",
+    "iosBody": "Open the web version in Safari → Share → Add to Home Screen. Messages and calls arrive as notifications on the locked screen.",
+    "iosButton": "Open the web version"
   }
 }

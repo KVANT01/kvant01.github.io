@@ -3,3 +3,11 @@
 @media(max-width:760px){.site-header .beta-badge{padding:3px 7px;font-size:10px}}@media(max-width:420px){body:has(.beta-badge-hero) .site-header .beta-badge{display:none}.site-header .header-inner{gap:8px}.privacy-header-home{display:none}}
 @media(max-width:360px){.site-header .brand>span{display:none}}
 .privacy-content h1{overflow-wrap:break-word;hyphens:auto}@media(max-width:420px){.privacy-content h1{font-size:28px;letter-spacing:-.8px}}
+
+.button-download{color:var(--text,#111);background:var(--surface,#fff);border:1px solid var(--line,#dfe3ea)}
+.download-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:28px}
+.download-card{display:flex;flex-direction:column;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:26px}
+.download-card h3{margin:0}
+.download-card p{margin:0;line-height:1.5}
+.download-card .button{align-self:flex-start}
+.download-note{font-size:13px;opacity:.75}
