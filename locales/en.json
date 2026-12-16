@@ -10,24 +10,24 @@
     "roadmap": "Roadmap",
     "guide": "Get started",
     "faq": "FAQ",
-    "open": "Open messenger",
+    "open": "Web version for iPhone",
     "language": "Language",
     "theme": "Theme",
     "themeAuto": "System",
     "themeLight": "Light",
     "themeDark": "Dark",
     "menu": "Open menu",
-    "download": "Download"
+    "download": "Android & Windows"
   },
   "hero": {
     "eyebrow": "COMMUNICATION WITHOUT A CENTRAL POINT",
     "title": "Your conversations. Your keys. Your network.",
     "lead": "OpenMesh is a messenger built around privacy: chats are protected with end-to-end encryption by default, and you do not need a phone number to sign in.",
-    "primary": "Open messenger",
+    "primary": "iPhone and iPad: web version",
     "secondary": "See how it works",
-    "note": "Android · Windows · iPhone and iPad · any browser",
+    "note": "Android and Windows — app · iPhone and iPad — web version",
     "visualAlt": "Diagram of devices exchanging encrypted messages through independent nodes",
-    "download": "Download the app"
+    "download": "Android and Windows: download the app"
   },
   "about": {
     "eyebrow": "WHAT IS OPENMESH",
@@ -241,39 +241,40 @@
   },
   "guide": {
     "eyebrow": "GET STARTED",
-    "title": "Open OpenMesh on any device",
-    "intro": "OpenMesh is a web app (PWA). Use it in your browser or add it to your home screen to launch it like an app.",
+    "title": "How to install OpenMesh",
+    "intro": "Android and Windows get a full app. On iPhone and iPad OpenMesh runs as the web version added to the Home Screen.",
     "steps": [
       {
-        "title": "iPhone and iPad",
+        "title": "Android — app",
         "body": [
-          "Open the OpenMesh link in Safari (not inside another app’s built-in browser).",
+          "Tap “Download the Android app (APK)” in the section above.",
+          "Open the downloaded OpenMesh.apk and allow installs from this source.",
+          "Launch OpenMesh and allow notifications, camera and microphone.",
+          "On Xiaomi, Redmi and POCO: in the app settings turn on Autostart, Battery saver → No restrictions and Show on lock screen, otherwise calls cannot reach a locked screen."
+        ]
+      },
+      {
+        "title": "Windows — app",
+        "body": [
+          "Click “Download the Windows app” in the section above.",
+          "Run OpenMesh-Setup.exe. If Windows warns you, click “More info” → “Run anyway”.",
+          "OpenMesh starts with Windows and runs from the tray icon. New versions install with the Update button in settings."
+        ]
+      },
+      {
+        "title": "iPhone and iPad — web version",
+        "body": [
+          "Open the OpenMesh web version in Safari (not in another app’s built-in browser).",
           "Tap Share at the bottom of the screen.",
-          "Choose Add to Home Screen, then confirm.",
-          "Launch OpenMesh using the new icon on your Home Screen."
-        ]
-      },
-      {
-        "title": "Android",
-        "body": [
-          "Open OpenMesh in Chrome or another compatible browser.",
-          "Open the browser menu and choose Install app or Add to Home screen.",
-          "Confirm and launch OpenMesh from your home screen."
-        ]
-      },
-      {
-        "title": "Desktop",
-        "body": [
-          "Open OpenMesh in a modern browser on Windows, macOS or Linux.",
-          "Look for the install icon in the address bar or Install app in the browser menu.",
-          "Confirm installation. OpenMesh will appear among your apps."
+          "Choose Add to Home Screen and confirm.",
+          "Launch OpenMesh from the new icon and allow notifications."
         ]
       }
     ],
     "idTitle": "Finding someone",
     "idBody": "Ask for the exact ID in the form name#CODE or scan their personal QR code. Partial-name search is not available. Compare the security code with the person before starting a conversation.",
     "pushTitle": "Notifications",
-    "pushBody": "Allow notifications in your browser and device settings. Push contains only the neutral “New message” marker, never chat text. Background behaviour depends on the browser and operating system."
+    "pushBody": "Allow notifications on first launch. A notification carries only a neutral “New message” or “Incoming call” marker, never the message text."
   },
   "security": {
     "eyebrow": "SECURITY",
@@ -361,18 +362,20 @@
   },
   "download": {
     "eyebrow": "DOWNLOAD",
-    "title": "OpenMesh on your devices",
-    "intro": "One account everywhere: sign in with your 12-word recovery phrase.",
-    "androidTitle": "Android",
+    "title": "Which version to choose",
+    "intro": "Android and Windows get an installable app. iPhone and iPad use the web version in Safari. One account everywhere: sign in with your 12-word recovery phrase.",
+    "androidTitle": "Android — app",
     "androidBody": "Real calls like in Telegram: full screen with a ringtone even on a locked phone. Message notifications and background work.",
-    "androidButton": "Download APK",
+    "androidButton": "Download the Android app (APK)",
     "androidNote": "Preview version. When installing, allow installs from this source.",
-    "windowsTitle": "Windows",
+    "windowsTitle": "Windows — app",
     "windowsBody": "Its own window and a tray icon, starts with Windows, Windows notifications, incoming calls over all windows.",
-    "windowsButton": "Download for Windows",
+    "windowsButton": "Download the Windows app",
     "windowsNote": "Unsigned preview: if Windows warns you, click “More info” → “Run anyway”.",
-    "iosTitle": "iPhone and iPad",
+    "iosTitle": "iPhone and iPad — web version",
     "iosBody": "Open the web version in Safari → Share → Add to Home Screen. Messages and calls arrive as notifications on the locked screen.",
-    "iosButton": "Open the web version"
+    "iosButton": "Open the web version in Safari",
+    "kindApp": "App",
+    "kindWeb": "Web version"
   }
 }

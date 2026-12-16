@@ -11,3 +11,6 @@
 .download-card p{margin:0;line-height:1.5}
 .download-card .button{align-self:flex-start}
 .download-note{font-size:13px;opacity:.75}
+.download-kind{align-self:flex-start;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+.kind-app{background:#2481cc;color:#fff}
+.kind-web{background:transparent;color:#2481cc;border:1px solid #2481cc}
