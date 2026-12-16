@@ -1,0 +1,358 @@
+{
+  "meta": {
+    "title": "OpenMesh — messaging without a single point of failure",
+    "description": "OpenMesh is a messenger with end-to-end encryption by default, phone-free identity and a network of independent nodes."
+  },
+  "nav": {
+    "about": "About",
+    "advantages": "Why OpenMesh",
+    "compare": "Compare",
+    "roadmap": "Roadmap",
+    "guide": "Get started",
+    "faq": "FAQ",
+    "open": "Open messenger",
+    "language": "Language",
+    "theme": "Theme",
+    "themeAuto": "System",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "menu": "Open menu"
+  },
+  "hero": {
+    "eyebrow": "COMMUNICATION WITHOUT A CENTRAL POINT",
+    "title": "Your conversations. Your keys. Your network.",
+    "lead": "OpenMesh is a messenger built around privacy: chats are protected with end-to-end encryption by default, and you do not need a phone number to sign in.",
+    "primary": "Open messenger",
+    "secondary": "See how it works",
+    "note": "One web client for phones and computers · Installable PWA",
+    "visualAlt": "Diagram of devices exchanging encrypted messages through independent nodes"
+  },
+  "about": {
+    "eyebrow": "WHAT IS OPENMESH",
+    "title": "A messenger that does not depend on one centre",
+    "body": "OpenMesh is designed as a distributed network. Encryption keys and chat history stay on users’ devices. Relay nodes help deliver encrypted packets but do not hold the keys to private conversations. The architecture supports multiple independent nodes and direct device connections.",
+    "callout": "A server is not the owner of your conversations. It is a replaceable network node, not the place where your account lives."
+  },
+  "advantages": {
+    "eyebrow": "WHY OPENMESH",
+    "title": "Privacy is not an optional setting",
+    "items": [
+      {
+        "title": "Encryption by default",
+        "body": "All personal chats and groups are designed for end-to-end encryption. Keys are created automatically and remain on devices."
+      },
+      {
+        "title": "No phone number required",
+        "body": "Use your own ID in the form name#CODE or a QR code to identify and find people. A phone number is not required."
+      },
+      {
+        "title": "No single point of failure",
+        "body": "The network is designed for multiple independent relays and direct device connections. One unavailable node should not take down the whole messenger."
+      },
+      {
+        "title": "Find people by ID or QR",
+        "body": "Find someone by their exact name#CODE ID, scan a QR code or open an invite link. There is no partial-name search or user enumeration."
+      },
+      {
+        "title": "Designed to work without a VPN",
+        "body": "OpenMesh is designed to work in Russia without a VPN, with independent nodes and no third-party CDNs or trackers on this site. Availability is tested before release."
+      },
+      {
+        "title": "An open, distributed network",
+        "body": "The architecture does not bind an account to one server. Anyone can run an independent relay and connect it to the network."
+      }
+    ]
+  },
+  "compare": {
+    "eyebrow": "AN HONEST COMPARISON",
+    "title": "OpenMesh and Telegram: different trade-offs",
+    "intro": "We do not claim OpenMesh already replaces every feature of a mature service. We compare privacy architecture and are clear about what still needs to be built.",
+    "left": "OpenMesh",
+    "right": "Telegram",
+    "rows": [
+      [
+        "Regular personal chats",
+        "End-to-end encryption by default",
+        "Cloud chats use client-server encryption; end-to-end encryption is available in Secret Chats"
+      ],
+      [
+        "Phone number",
+        "Not required for sign-in or discovery",
+        "Used to register an account"
+      ],
+      [
+        "Where keys are kept",
+        "On users’ devices",
+        "Cloud chats are stored in Telegram’s cloud; Secret Chats are device-specific"
+      ],
+      [
+        "Network resilience",
+        "A pool of independent relays and direct connections — architectural goal",
+        "Centralised cloud infrastructure"
+      ],
+      [
+        "Channels and large communities",
+        "Planned for the own-server phase",
+        "Available"
+      ],
+      [
+        "Ecosystem and maturity",
+        "In development; features are labelled in the roadmap",
+        "A mature, large ecosystem"
+      ]
+    ],
+    "footnote": "This comparison describes OpenMesh’s architecture and roadmap, not a promise of equal speed, scale or maturity. Telegram also offers end-to-end encrypted Secret Chats."
+  },
+  "roadmap": {
+    "eyebrow": "DEVELOPMENT PLAN",
+    "title": "No guesswork: what exists and what comes next",
+    "intro": "Statuses are taken from the project feature plan. “Available” means marked as implemented in that plan; it does not guarantee availability in every build.",
+    "status": {
+      "done": "Available",
+      "next": "In progress / next",
+      "later": "Later",
+      "server": "Server phase"
+    },
+    "groups": [
+      {
+        "title": "Account and people",
+        "items": [
+          [
+            "Phone-free sign-in, on-device keys and recovery phrase",
+            "done"
+          ],
+          [
+            "Find people by name#CODE ID, QR and invite link",
+            "done"
+          ],
+          [
+            "Requests from unknown people and security code",
+            "done"
+          ],
+          [
+            "Block list, contact notes and renaming contacts",
+            "next"
+          ],
+          [
+            "Profile photo and bio; multiple devices",
+            "later"
+          ],
+          [
+            "Optional phone number and hashed address-book discovery",
+            "server"
+          ]
+        ]
+      },
+      {
+        "title": "Chats and messages",
+        "items": [
+          [
+            "Chat list, search, pinning, mute and unread states",
+            "done"
+          ],
+          [
+            "Replies, edit, delete, reactions, forwarding and drafts",
+            "done"
+          ],
+          [
+            "Folders, archive, read/unread controls and mute duration",
+            "next"
+          ],
+          [
+            "Text formatting, emoji picker and clickable links",
+            "next"
+          ],
+          [
+            "Read receipts and typing indicator",
+            "next"
+          ],
+          [
+            "Saved Messages, scheduled and self-destructing messages",
+            "later"
+          ],
+          [
+            "Small groups up to about 50 people",
+            "later"
+          ],
+          [
+            "Channels, large groups, Stories and global search",
+            "server"
+          ]
+        ]
+      },
+      {
+        "title": "Media, files and calls",
+        "items": [
+          [
+            "Compressed and original-quality photos with previews",
+            "next"
+          ],
+          [
+            "Video, files and resumable transfers",
+            "next"
+          ],
+          [
+            "Voice messages, video notes, stickers and GIFs",
+            "later"
+          ],
+          [
+            "1:1 voice/video calls, call history and group calls",
+            "later"
+          ]
+        ]
+      },
+      {
+        "title": "Bots, settings and platforms",
+        "items": [
+          [
+            "PWA web app, light/dark theme, Russian and English",
+            "done"
+          ],
+          [
+            "Basic bots and SDK",
+            "next"
+          ],
+          [
+            "Text size, chat backgrounds, notifications and privacy controls",
+            "next"
+          ],
+          [
+            "App passcode, encrypted backup and chat export",
+            "later"
+          ],
+          [
+            "Bot platform, mini apps and bot hosting",
+            "server"
+          ],
+          [
+            "Gifts, payments and encrypted cloud sync",
+            "server"
+          ],
+          [
+            "Native Android, Windows, iOS, macOS and Linux apps",
+            "later"
+          ]
+        ]
+      }
+    ],
+    "serverNote": "The server phase is tentatively no earlier than summer 2027, subject to the owner deciding to rent a server. Even then, a server must remain a replaceable network node: private chats, keys and direct connections must not depend on it."
+  },
+  "guide": {
+    "eyebrow": "GET STARTED",
+    "title": "Open OpenMesh on any device",
+    "intro": "OpenMesh is a web app (PWA). Use it in your browser or add it to your home screen to launch it like an app.",
+    "steps": [
+      {
+        "title": "iPhone and iPad",
+        "body": [
+          "Open the OpenMesh link in Safari (not inside another app’s built-in browser).",
+          "Tap Share at the bottom of the screen.",
+          "Choose Add to Home Screen, then confirm.",
+          "Launch OpenMesh using the new icon on your Home Screen."
+        ]
+      },
+      {
+        "title": "Android",
+        "body": [
+          "Open OpenMesh in Chrome or another compatible browser.",
+          "Open the browser menu and choose Install app or Add to Home screen.",
+          "Confirm and launch OpenMesh from your home screen."
+        ]
+      },
+      {
+        "title": "Desktop",
+        "body": [
+          "Open OpenMesh in a modern browser on Windows, macOS or Linux.",
+          "Look for the install icon in the address bar or Install app in the browser menu.",
+          "Confirm installation. OpenMesh will appear among your apps."
+        ]
+      }
+    ],
+    "idTitle": "Finding someone",
+    "idBody": "Ask for the exact ID in the form name#CODE or scan their personal QR code. Partial-name search is not available. Compare the security code with the person before starting a conversation.",
+    "pushTitle": "Notifications",
+    "pushBody": "Allow notifications in your browser and device settings. Push contains only the neutral “New message” marker, never chat text. Background behaviour depends on the browser and operating system."
+  },
+  "security": {
+    "eyebrow": "SECURITY",
+    "title": "Your key is your responsibility",
+    "items": [
+      {
+        "title": "Compare security codes",
+        "body": "When you first connect, compare the security code with the other person over an independent channel. The contact key is pinned after adding the contact."
+      },
+      {
+        "title": "Protect your recovery phrase",
+        "body": "Your recovery phrase grants access to your keys. Write it down and keep it somewhere safe, separately from your device."
+      },
+      {
+        "title": "Never share your 12-word phrase with anyone",
+        "body": "Support, friends and relay administrators should never ask for your phrase. Anyone who obtains it may gain access to your account."
+      },
+      {
+        "title": "Verify who you are talking to",
+        "body": "Check the ID and QR code with the person you intend to add. Do not trust unexpected links or requests to reveal secrets."
+      }
+    ],
+    "warning": "OpenMesh cannot recover your phrase for you: your keys belong to you."
+  },
+  "faq": {
+    "eyebrow": "QUESTIONS & ANSWERS",
+    "title": "The essentials, clearly answered",
+    "items": [
+      [
+        "Do I need a phone number?",
+        "No. Sign-in uses a cryptographic identity on your device. People find each other by exact ID or QR code."
+      ],
+      [
+        "Who can read my messages?",
+        "Personal chats use end-to-end encryption. Relays forward encrypted packets and do not have the keys needed to read conversations."
+      ],
+      [
+        "Will the messenger stop working if a relay goes offline?",
+        "The architecture supports multiple independent relays and direct device connections. Availability still depends on the network and reachable nodes; uninterrupted service cannot be guaranteed."
+      ],
+      [
+        "Does OpenMesh work in Russia without a VPN?",
+        "That is a mandatory project goal. Before release, the site and required endpoints are checked from Russian networks without a VPN. Actual availability may vary by provider and current restrictions."
+      ],
+      [
+        "Are channels, large groups and bots available now?",
+        "Not all of them. Basic bots are a next-stage item; channels, large groups and the mini-app platform belong to the server phase."
+      ],
+      [
+        "Can I use OpenMesh on iPhone?",
+        "Yes, through Safari and Add to Home Screen. iOS PWA has operating-system limitations for background activity and notifications."
+      ],
+      [
+        "Where is chat history stored?",
+        "Keys and local history are stored on devices. Encrypted server sync between devices is planned for a later phase."
+      ],
+      [
+        "Are other languages supported?",
+        "This version of the site is available in Russian and English. The product specification calls for expanding the site and app to the full language set."
+      ]
+    ]
+  },
+  "footer": {
+    "tagline": "Communication without a single point of failure.",
+    "privacy": "Privacy starts with architecture.",
+    "top": "Back to top",
+    "disclaimer": "OpenMesh is under active development. Feature status and availability may change as new versions are released.",
+    "privacyLink": "Privacy policy"
+  },
+  "betaLabel": "Beta",
+  "privacy": {
+    "title": "Privacy policy — messages and calls",
+    "draftNotice": "Draft. Text is being clarified.",
+    "home": "Home",
+    "backHome": "Back to home",
+    "messagesTitle": "Messages",
+    "messagesBody": "All messages are encrypted on your device and decrypted only on the recipient’s device. The relay server through which they pass stores only encrypted data and cannot read message text, files or voice messages.",
+    "callsTitle": "Calls",
+    "callsBody": "Voice and video are transmitted directly between participants and encrypted between them (DTLS-SRTP). If a direct connection is not possible, media packets pass through a relay server (TURN). This server is currently provided by Cloudflare. Cloudflare cannot access the contents of a call. It can see participants’ IP addresses, ports, session times and traffic volume. The retention period for this data is determined by Cloudflare’s policy; we do not control it. This is a temporary solution: Cloudflare will be fully excluded after our own relay server becomes available.",
+    "claimsTitle": "What we do not claim",
+    "claimsBody": "We do not know how Cloudflare stores metadata, and we have not tested service availability from Russia.",
+    "sources": "Sources: Cloudflare TURN documentation (media encryption with DTLS; Cloudflare cannot access media contents; visible data includes IP addresses, ports and session times)."
+  }
+}
