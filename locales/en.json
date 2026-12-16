@@ -353,6 +353,8 @@
     "callsBody": "Voice and video are transmitted directly between participants and encrypted between them (DTLS-SRTP). If a direct connection is not possible, media packets pass through a relay server (TURN). This server is currently provided by Cloudflare. Cloudflare cannot access the contents of a call. It can see participants’ IP addresses, ports, session times and traffic volume. The retention period for this data is determined by Cloudflare’s policy; we do not control it. This is a temporary solution: Cloudflare will be fully excluded after our own relay server becomes available.",
     "claimsTitle": "What we do not claim",
     "claimsBody": "We do not know how Cloudflare stores metadata, and we have not tested service availability from Russia.",
-    "sources": "Sources: Cloudflare TURN documentation (media encryption with DTLS; Cloudflare cannot access media contents; visible data includes IP addresses, ports and session times)."
+    "sources": "Sources: Cloudflare TURN documentation (media encryption with DTLS; Cloudflare cannot access media contents; visible data includes IP addresses, ports and session times).",
+    "botTitle": "OpenMesh support bot",
+    "botBody": "Your chat with the OpenMesh bot is encrypted like any other chat. To answer in free text, the bot sends the text of your messages to it to the Groq AI service (without your name, ID or keys) and receives a reply. The conversation history is kept only in the bot's memory and is erased when it restarts. Questions you pass to the team with /human are read by the project administrator. Never send the bot your 12 recovery words or passwords — nobody will ever ask for them."
   }
 }
