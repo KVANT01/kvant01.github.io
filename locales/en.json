@@ -6,7 +6,6 @@
   "nav": {
     "about": "About",
     "advantages": "Why OpenMesh",
-    "compare": "Compare",
     "roadmap": "Roadmap",
     "guide": "Get started",
     "faq": "FAQ",
@@ -65,83 +64,42 @@
       }
     ]
   },
-  "compare": {
-    "eyebrow": "AN HONEST COMPARISON",
-    "title": "OpenMesh and Telegram: different trade-offs",
-    "intro": "We do not claim OpenMesh already replaces every feature of a mature service. We compare privacy architecture and are clear about what still needs to be built.",
-    "left": "OpenMesh",
-    "right": "Telegram",
-    "rows": [
-      [
-        "Regular personal chats",
-        "End-to-end encryption by default",
-        "Cloud chats use client-server encryption; end-to-end encryption is available in Secret Chats"
-      ],
-      [
-        "Phone number",
-        "Not required for sign-in or discovery",
-        "Used to register an account"
-      ],
-      [
-        "Where keys are kept",
-        "On users’ devices",
-        "Cloud chats are stored in Telegram’s cloud; Secret Chats are device-specific"
-      ],
-      [
-        "Network resilience",
-        "A pool of independent relays and direct connections — architectural goal",
-        "Centralised cloud infrastructure"
-      ],
-      [
-        "Channels and large communities",
-        "Planned for the own-server phase",
-        "Available"
-      ],
-      [
-        "Ecosystem and maturity",
-        "In development; features are labelled in the roadmap",
-        "A mature, large ecosystem"
-      ]
-    ],
-    "footnote": "This comparison describes OpenMesh’s architecture and roadmap, not a promise of equal speed, scale or maturity. Telegram also offers end-to-end encrypted Secret Chats."
-  },
   "roadmap": {
     "eyebrow": "DEVELOPMENT PLAN",
     "title": "No guesswork: what exists and what comes next",
-    "intro": "Statuses are taken from the project feature plan. “Available” means marked as implemented in that plan; it does not guarantee availability in every build.",
+    "intro": "What already works and what comes next.",
     "status": {
       "done": "Available",
       "next": "In progress / next",
-      "later": "Later",
-      "server": "Server phase"
+      "later": "Later"
     },
     "groups": [
       {
         "title": "Account and people",
         "items": [
           [
-            "Phone-free sign-in, on-device keys and recovery phrase",
+            "Sign-in without a phone number, keys on the device, recovery phrase",
             "done"
           ],
           [
-            "Find people by name#CODE ID, QR and invite link",
+            "Search by ID name#CODE, QR code and invite link",
             "done"
           ],
           [
-            "Requests from unknown people and security code",
+            "Requests from strangers and safety code",
             "done"
           ],
           [
-            "Block list, contact notes and renaming contacts",
-            "next"
+            "Blocking and renaming contacts",
+            "done"
           ],
           [
-            "Profile photo and bio; multiple devices",
+            "Profile photo and stories",
+            "done"
+          ],
+          [
+            "Several devices on one account",
             "later"
-          ],
-          [
-            "Optional phone number and hashed address-book discovery",
-            "server"
           ]
         ]
       },
@@ -149,36 +107,32 @@
         "title": "Chats and messages",
         "items": [
           [
-            "Chat list, search, pinning, mute and unread states",
+            "Chat list, search, pinning, mute, folders and archive",
             "done"
           ],
           [
-            "Replies, edit, delete, reactions, forwarding and drafts",
+            "Replies, editing, deleting, reactions, forwarding and drafts",
             "done"
           ],
           [
-            "Folders, archive, read/unread controls and mute duration",
+            "Read receipts, Saved Messages and disappearing messages",
+            "done"
+          ],
+          [
+            "Messages without internet via SMS and nearby sharing",
+            "done"
+          ],
+          [
+            "Text formatting and “typing…”",
             "next"
           ],
           [
-            "Text formatting, emoji picker and clickable links",
-            "next"
-          ],
-          [
-            "Read receipts and typing indicator",
-            "next"
-          ],
-          [
-            "Saved Messages, scheduled and self-destructing messages",
+            "Groups",
             "later"
           ],
           [
-            "Small groups up to about 50 people",
+            "Channels, large communities and global search",
             "later"
-          ],
-          [
-            "Channels, large groups, Stories and global search",
-            "server"
           ]
         ]
       },
@@ -186,58 +140,57 @@
         "title": "Media, files and calls",
         "items": [
           [
-            "Compressed and original-quality photos with previews",
+            "Photos, videos, files and resuming after a break",
+            "done"
+          ],
+          [
+            "Voice messages",
+            "done"
+          ],
+          [
+            "1:1 voice and video calls, small call window",
+            "done"
+          ],
+          [
+            "Video messages, stickers and GIFs",
             "next"
           ],
           [
-            "Video, files and resumable transfers",
-            "next"
-          ],
-          [
-            "Voice messages, video notes, stickers and GIFs",
-            "later"
-          ],
-          [
-            "1:1 voice/video calls, call history and group calls",
+            "Group calls",
             "later"
           ]
         ]
       },
       {
-        "title": "Bots, settings and platforms",
+        "title": "Apps and settings",
         "items": [
           [
-            "PWA web app, light/dark theme, Russian and English",
+            "Android and Windows apps, web version for iPhone and computers",
             "done"
           ],
           [
-            "Basic bots and SDK",
+            "14 languages, themes and chat wallpapers",
+            "done"
+          ],
+          [
+            "OpenMesh assistant bot",
+            "done"
+          ],
+          [
+            "App passcode and chat export",
             "next"
           ],
           [
-            "Text size, chat backgrounds, notifications and privacy controls",
-            "next"
-          ],
-          [
-            "App passcode, encrypted backup and chat export",
+            "Apps for iPhone, macOS and Linux",
             "later"
           ],
           [
-            "Bot platform, mini apps and bot hosting",
-            "server"
-          ],
-          [
-            "Gifts, payments and encrypted cloud sync",
-            "server"
-          ],
-          [
-            "Native Android, Windows, iOS, macOS and Linux apps",
+            "Bot platform and mini apps",
             "later"
           ]
         ]
       }
-    ],
-    "serverNote": "The server phase is tentatively no earlier than summer 2027, subject to the owner deciding to rent a server. Even then, a server must remain a replaceable network node: private chats, keys and direct connections must not depend on it."
+    ]
   },
   "guide": {
     "eyebrow": "GET STARTED",
@@ -321,7 +274,7 @@
       ],
       [
         "Are channels, large groups and bots available now?",
-        "Not all of them. Basic bots are a next-stage item; channels, large groups and the mini-app platform belong to the server phase."
+        "Channels and large communities will come later. The OpenMesh assistant bot already works."
       ],
       [
         "Can I use OpenMesh on iPhone?",
@@ -329,11 +282,11 @@
       ],
       [
         "Where is chat history stored?",
-        "Keys and local history are stored on devices. Encrypted server sync between devices is planned for a later phase."
+        "Keys and messages are stored only on your devices. Save your secret phrase so you never lose the account."
       ],
       [
         "Are other languages supported?",
-        "This version of the site is available in Russian and English. The product specification calls for expanding the site and app to the full language set."
+        "The app is available in 14 languages, the site in Russian and English."
       ]
     ]
   },
@@ -365,7 +318,7 @@
     "title": "Which version to choose",
     "intro": "Android and Windows get an installable app. iPhone and iPad use the web version in Safari. One account everywhere: sign in with your 12-word recovery phrase.",
     "androidTitle": "Android — app",
-    "androidBody": "Real calls like in Telegram: full screen with a ringtone even on a locked phone. Message notifications and background work.",
+    "androidBody": "Full-screen calls with a ringtone even on a locked phone. Message notifications and background work.",
     "androidButton": "Download the Android app (APK)",
     "androidNote": "Preview version. When installing, allow installs from this source.",
     "windowsTitle": "Windows — app",
