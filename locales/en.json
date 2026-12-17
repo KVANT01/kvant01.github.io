@@ -26,7 +26,8 @@
     "secondary": "See how it works",
     "note": "Android and Windows — app · iPhone and iPad — web version",
     "visualAlt": "Diagram of devices exchanging encrypted messages through independent nodes",
-    "download": "Android and Windows: download the app"
+    "download": "Android and Windows: download the app",
+    "accounts": "active accounts"
   },
   "about": {
     "eyebrow": "WHAT IS OPENMESH",

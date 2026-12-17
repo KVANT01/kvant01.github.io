@@ -14,3 +14,5 @@
 .download-kind{align-self:flex-start;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
 .kind-app{background:#2481cc;color:#fff}
 .kind-web{background:transparent;color:#2481cc;border:1px solid #2481cc}
+
+.accounts-counter{margin-top:10px;font-size:15px;color:var(--muted,#5b6475)}.accounts-number{font-weight:800;font-size:20px;color:var(--accent,#5b5ce2)}

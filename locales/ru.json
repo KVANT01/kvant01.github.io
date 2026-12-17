@@ -26,7 +26,8 @@
     "secondary": "Узнать, как это устроено",
     "note": "Android и Windows — приложение · iPhone и iPad — веб-версия",
     "visualAlt": "Схема обмена зашифрованными сообщениями между устройствами через независимые узлы",
-    "download": "Android и Windows: скачать приложение"
+    "download": "Android и Windows: скачать приложение",
+    "accounts": "действующих аккаунтов"
   },
   "about": {
     "eyebrow": "ЧТО ТАКОЕ OPENMESH",

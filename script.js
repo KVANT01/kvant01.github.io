@@ -22,3 +22,6 @@ function init(){const language=$("#language");if(language)language.addEventListe
 init();
 /* Download buttons point at the current versioned file from the app's version list, so a download never hits a file that is being replaced. */
 (async()=>{try{const r=await fetch("/openmesh-app/native-versions.json",{cache:"no-store"});if(!r.ok)return;const v=await r.json();const ok=u=>typeof u==="string"&&u.startsWith("https://github.com/KVANT01/openmesh-app/releases/download/");for(const k of["android","windows"]){const u=v&&v[k]&&v[k].url;if(ok(u))document.querySelectorAll('[data-dl="'+k+'"]').forEach(a=>{a.href=u})}}catch{}})();
+
+// Live counter: accounts that used OpenMesh in the last 30 days (only a number, from the relay).
+(async()=>{try{const r=await fetch("https://relay.veltron-host.netcraze.link/stats",{cache:"no-store"});if(!r.ok)return;const v=await r.json();if(typeof v.accounts!=="number"||v.accounts<1)return;const n=document.getElementById("accounts-number"),box=document.getElementById("accounts-counter");if(!n||!box)return;n.textContent=v.accounts.toLocaleString(document.documentElement.lang||"ru");box.hidden=false}catch{}})();
