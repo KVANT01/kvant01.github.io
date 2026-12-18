@@ -252,7 +252,7 @@
           "If the old device has no camera (for example a Windows computer): there open Settings → Devices → “Show a QR for the new device”, and on the phone tap “Scan a QR on another device”. Confirm on the computer.",
           "You can also type the recovery words by hand. For QR sign-in the old device remembers the 12 words; you can undo it: Settings → Devices → “Forget the 12 words on this device”.",
           "New messages arrive on all devices; sent messages, contacts, groups and their messages are copied. Old history is not moved: there is no cloud.",
-          "Ticks like Telegram: one — sent, two white — reached the recipient's device, two blue — read."
+          "Ticks: one — sent, two white — reached the recipient's device, two blue — read."
         ]
       },
       {
@@ -382,10 +382,7 @@
     "messagesTitle": "Messages",
     "messagesBody": "All messages are encrypted on your device and decrypted only on the recipient’s device. The relay server through which they pass stores only encrypted data and cannot read message text, files or voice messages.",
     "callsTitle": "Calls",
-    "callsBody": "Voice and video are transmitted directly between participants and encrypted between them (DTLS-SRTP). If a direct connection is not possible, media packets pass through a relay server (TURN). This server is currently provided by Cloudflare (Cloudflare’s global network: the server is not in one fixed country — each participant is automatically connected to the Cloudflare data center nearest to them). Cloudflare cannot access the contents of a call. It can see participants’ IP addresses, ports, session times and traffic volume. The retention period for this data is determined by Cloudflare’s policy; we do not control it. This is a temporary solution: Cloudflare will be fully excluded after our own relay server becomes available.",
-    "claimsTitle": "What we do not claim",
-    "claimsBody": "We do not know how Cloudflare stores metadata, and we have not tested service availability from Russia.",
-    "sources": "Sources: Cloudflare TURN documentation (media encryption with DTLS; Cloudflare cannot access media contents; visible data includes IP addresses, ports and session times).",
+    "callsBody": "Voice and video are transmitted directly between participants and encrypted between them (DTLS-SRTP). If a direct connection is not possible, media packets pass through a relay server (TURN). This relay cannot decrypt the contents of a call.",
     "botTitle": "OpenMesh support bot",
     "botBody": "Your chat with the OpenMesh bot is encrypted like any other chat. To answer in free text, the bot sends the text of your messages to it to the Groq AI service (without your name, ID or keys) and receives a reply. The conversation history is kept only in the bot's memory and is erased when it restarts. Questions you pass to the team with /human are read by the project administrator. Never send the bot your 12 recovery words or passwords — nobody will ever ask for them."
   },
