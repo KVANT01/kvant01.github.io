@@ -100,7 +100,7 @@
           ],
           [
             "Several devices on one account",
-            "later"
+            "done"
           ]
         ]
       },
@@ -222,6 +222,43 @@
           "Tap Share at the bottom of the screen.",
           "Choose Add to Home Screen and confirm.",
           "Launch OpenMesh from the new icon and allow notifications."
+        ]
+      },
+      {
+        "title": "A second device: phone, tablet, computer",
+        "body": [
+          "Install OpenMesh on the new device and choose “I already have an account” → “Sign in with a QR from another device”.",
+          "On the old device open Settings → Devices → “Connect a device by QR” and point the camera at the new device's QR. Confirm the sign-in.",
+          "If the old device has no camera (for example a Windows computer): there open Settings → Devices → “Show a QR for the new device”, and on the phone tap “Scan a QR on another device”. Confirm on the computer.",
+          "You can also type the recovery words by hand. For QR sign-in the old device remembers the 12 words; you can undo it: Settings → Devices → “Forget the 12 words on this device”.",
+          "New messages arrive on all devices; sent messages, contacts, groups and their messages are copied. Old history is not moved: there is no cloud."
+        ]
+      },
+      {
+        "title": "Online lessons: classes and the board",
+        "body": [
+          "Create a group for the class and add the students. Paperclip → “Lesson”: date, time, topic; members get a card and a reminder 10 minutes before.",
+          "Start a group call (🎥). The “Lesson” button turns on lesson mode: everyone except the teacher is muted; a student raises a hand ✋ and the teacher gives the floor.",
+          "The “Board” button opens a shared board for everyone: colours, thickness, eraser, undo, background (white, grid, dark). By default only the teacher draws; the people icon lets everyone draw. “Save” stores the board as an image.",
+          "“Screen” shows a presentation or a document. Polls: paperclip → “Poll”. On Windows and tablets the board works with a mouse, a pen and a finger."
+        ]
+      },
+      {
+        "title": "Business conference",
+        "body": [
+          "Create a team group, start a video call of up to 10 people and open the “Board” for diagrams and notes.",
+          "For a speaker use a live stream (📡): up to 9 viewers without camera or microphone.",
+          "Save the board as an image and send it to the group as a normal file."
+        ]
+      },
+      {
+        "title": "Remote computer control",
+        "body": [
+          "You can control a computer that runs the OpenMesh Windows app version 1.0.90 or newer, from any device: phone, tablet, computer or browser.",
+          "On the computer to be controlled: Settings → Devices → turn on “Allow controlling this computer”. Requests are accepted only from your contacts.",
+          "On your device, open the contact's profile and tap “Control computer”. A request appears on the computer — click “Allow”.",
+          "Mouse, clicks, wheel and keyboard work as if you sat at the computer; paste text with the “Keyboard” button. During a session the computer shows a red bar with a “Stop” button.",
+          "The primary screen is shown. Administrator (UAC) prompts and the Windows lock screen cannot be controlled."
         ]
       }
     ],
