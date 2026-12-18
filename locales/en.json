@@ -398,11 +398,11 @@
     "androidButton": "Download the Android app (APK)",
     "androidNote": "Preview version. When installing, allow installs from this source.",
     "windowsTitle": "Windows — app",
-    "windowsBody": "Its own window and a tray icon, starts with Windows, Windows notifications, incoming calls over all windows.",
+    "windowsBody": "Its own window and a tray icon, optional autostart in the installer, built-in relay service on startup, Windows notifications, incoming calls over all windows.",
     "windowsButton": "Download the Windows app",
     "windowsNote": "Unsigned preview: if Windows warns you, click “More info” → “Run anyway”.",
     "iosTitle": "iPhone and iPad — web version",
-    "iosBody": "Open the web version in Safari → Share → Add to Home Screen. Messages and calls arrive as notifications on the locked screen.",
+    "iosBody": "Open the web version in Safari → Share → Add to Home Screen. Web Push notifications on iOS 16.4+ work only when added to the Home Screen.",
     "iosButton": "Open the web version in Safari",
     "kindApp": "App",
     "kindWeb": "Web version"
