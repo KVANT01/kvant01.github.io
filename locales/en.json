@@ -113,6 +113,14 @@
           [
             "Second device sign-in by QR",
             "done"
+          ],
+          [
+            "Location, reminders, auto-reply, SOS",
+            "done"
+          ],
+          [
+            "Lesson recording",
+            "done"
           ]
         ]
       },
@@ -254,7 +262,8 @@
           "Start a group call (🎥). The “Lesson” button turns on lesson mode: everyone except the teacher is muted; a student raises a hand ✋ and the teacher gives the floor.",
           "The “Board” button opens a shared board for everyone: colours, thickness, eraser, undo, background (white, grid, dark). By default only the teacher draws; the people icon lets everyone draw. “Save” stores the board as an image.",
           "“Screen” shows a presentation or a document. Polls: paperclip → “Poll”. On Windows and tablets the board works with a mouse, a pen and a finger.",
-          "Students join a lesson from a phone: they see and hear the teacher, watch the board and screen sharing, and draw on the board if the teacher allows it."
+          "Students join a lesson from a phone: they see and hear the teacher, watch the board and screen sharing, and draw on the board if the teacher allows it.",
+          "On a computer the teacher can record the lesson with the “Record” button: the screen and everyone's voices are saved to a file on the teacher's computer."
         ]
       },
       {
@@ -276,7 +285,18 @@
           "The primary screen is shown. Administrator (UAC) prompts and the Windows lock screen cannot be controlled.",
           "Your own computer (same account on phone and computer) needs no contacts: Settings → Devices → “Control my computer”.",
           "You can control from a phone too: tap = click, long press = right click, two fingers = scroll, the “Keyboard” button types text.",
-          "The “Control computer” button appears only when the contact (or your own account) has a computer open with the OpenMesh Windows app and control enabled. Phones and tablets cannot be controlled — they only control."
+          "The “Control computer” button appears only when the contact (or your own account) has a computer open with the OpenMesh Windows app and control enabled. Phones and tablets cannot be controlled — they only control.",
+          "No connection without consent: the controlled computer always shows a request, and only after “Allow” is the screen shared and control enabled."
+        ]
+      },
+      {
+        "title": "Everyday tools",
+        "body": [
+          "Location: paperclip → “Send location” — the other person gets a map link.",
+          "Reminder: hold a message → “Remind me” (in 1 hour, 3 hours, tomorrow at 9:00). It arrives in Saved Messages with a notification.",
+          "Auto-reply: Settings → Tools. Replies to each contact at most once in 12 hours.",
+          "SOS: Settings → Tools — tick people close to you and tap “Send SOS” twice. They get a message with your location. It does not replace emergency services — in danger, call 112.",
+          "Tap a name in a group to open a private chat; someone not in your contacts can be added right away."
         ]
       }
     ],
