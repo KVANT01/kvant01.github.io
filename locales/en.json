@@ -240,7 +240,8 @@
           "Create a group for the class and add the students. Paperclip → “Lesson”: date, time, topic; members get a card and a reminder 10 minutes before.",
           "Start a group call (🎥). The “Lesson” button turns on lesson mode: everyone except the teacher is muted; a student raises a hand ✋ and the teacher gives the floor.",
           "The “Board” button opens a shared board for everyone: colours, thickness, eraser, undo, background (white, grid, dark). By default only the teacher draws; the people icon lets everyone draw. “Save” stores the board as an image.",
-          "“Screen” shows a presentation or a document. Polls: paperclip → “Poll”. On Windows and tablets the board works with a mouse, a pen and a finger."
+          "“Screen” shows a presentation or a document. Polls: paperclip → “Poll”. On Windows and tablets the board works with a mouse, a pen and a finger.",
+          "Students join a lesson from a phone: they see and hear the teacher, watch the board and screen sharing, and draw on the board if the teacher allows it."
         ]
       },
       {
@@ -248,7 +249,8 @@
         "body": [
           "Create a team group, start a video call of up to 10 people and open the “Board” for diagrams and notes.",
           "For a speaker use a live stream (📡): up to 9 viewers without camera or microphone.",
-          "Save the board as an image and send it to the group as a normal file."
+          "Save the board as an image and send it to the group as a normal file.",
+          "Participants can join from a phone: video, audio, the board and screen sharing work just like on a computer."
         ]
       },
       {
@@ -258,7 +260,9 @@
           "On the computer to be controlled: Settings → Devices → turn on “Allow controlling this computer”. Requests are accepted only from your contacts.",
           "On your device, open the contact's profile and tap “Control computer”. A request appears on the computer — click “Allow”.",
           "Mouse, clicks, wheel and keyboard work as if you sat at the computer; paste text with the “Keyboard” button. During a session the computer shows a red bar with a “Stop” button.",
-          "The primary screen is shown. Administrator (UAC) prompts and the Windows lock screen cannot be controlled."
+          "The primary screen is shown. Administrator (UAC) prompts and the Windows lock screen cannot be controlled.",
+          "Your own computer (same account on phone and computer) needs no contacts: Settings → Devices → “Control my computer”.",
+          "You can control from a phone too: tap = click, long press = right click, two fingers = scroll, the “Keyboard” button types text."
         ]
       }
     ],
